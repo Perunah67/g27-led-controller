@@ -1,4 +1,4 @@
-# g27-led-controller
+# G27-Led-Controller
 A tiny Windows app that lets you control the shift LEDs on a Logitech G27 steering wheel yourself, with no game running. Make the lights bounce, sweep, chase or flash, change the speed, and record your own animations by clicking the LEDs.
 
 # DISCLAIMER
