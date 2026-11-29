@@ -47,9 +47,9 @@ Windows only. Not tested on other wheels (G25, G29, etc.).
 
 # Troubleshooting
 
-"G27 not found": check the cable and that the wheel is in native mode.
-"Compatibility mode": switch the wheel to G27 mode in Logitech's software.
-Antivirus warning on the exe: PyInstaller exes are often flagged falsely because they are unsigned. You can inspect or run the source instead.
+- ## "G27 not found": check the cable and that the wheel is in native mode.
+- ## "Compatibility mode": switch the wheel to G27 mode in Logitech's software.
+- ## Antivirus warning on the exe: PyInstaller exes are often flagged falsely because they are unsigned. You can inspect or run the source instead.
 
 
 # Disclaimer
