@@ -11,7 +11,6 @@ This whole app was vibecoded with Claude in about 20min
 - Built-in recorder: record live or frame by frame by clicking the LEDs, then save and reuse your animations
 - Optional auto-pause while a game of your choice is running, so the game can control the LEDs
 - Remembers your settings and recordings
-- Two versions: 5-LED and 10-LED
 
 # Download
 
