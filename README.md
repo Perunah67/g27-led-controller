@@ -2,7 +2,9 @@
 A tiny Windows app that lets you control the shift LEDs on a Logitech G27 steering wheel yourself, with no game running. Make the lights bounce, sweep, chase or flash, change the speed, and record your own animations by clicking the LEDs.
 
 # DISCLAIMER
-This whole app was vibecoded with Claude in about 20min
+*This whole app was vibecoded with Claude in about 20min*
+
+**All feedback, bug reports and suggestions are highly appreciated and you can send them in here: https://www.reddit.com/r/LogitechG/comments/1y8adjr/custom_patterns_for_g27_wheel_lights/**
 
 # Features
 - 19 built-in animations: bounce, sweeps, center in/out, fill, chase, theater chase, police flash, rev meter, sparkle, binary counter and more
@@ -47,9 +49,9 @@ Windows only. Not tested on other wheels (G25, G29, etc.).
 
 # Troubleshooting
 
-- ## "G27 not found": check the cable and that the wheel is in native mode.
-- ## "Compatibility mode": switch the wheel to G27 mode in Logitech's software.
-- ## Antivirus warning on the exe: PyInstaller exes are often flagged falsely because they are unsigned. You can inspect or run the source instead.
+- **"G27 not found"**: check the cable and that the wheel is in native mode.
+- **"Compatibility mode"**: switch the wheel to G27 mode in Logitech's software.
+- **Antivirus warning on the exe**: PyInstaller exes are often flagged falsely because they are unsigned. You can inspect or run the source instead.
 
 
 # Disclaimer
