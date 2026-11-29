@@ -35,8 +35,7 @@ Make sure your G27 is plugged in and in native G27 mode (USB ID 046d:c29b).
 - Logitech's driver software (G HUB / Gaming Software) sets this up.
 - Start the app and pick an animation.
 - To record: press Record, click the LEDs in the preview to toggle them, press Stop. Use Save as to keep it. Tick Step-by-step to add frames one at a time with Add frame.
-
-# Settings and recordings are saved as .json files next to the app. To share a recording, send the .recordings.json file.
+ - Settings and recordings are saved as .json files next to the app. To share a recording, send the .recordings.json file.
 
 # Limitations
 
