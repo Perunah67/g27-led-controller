@@ -13,6 +13,7 @@ A tiny Windows app that lets you control the shift LEDs on a Logitech G27 steeri
 - Built-in recorder: record live or frame by frame by clicking the LEDs, then save and reuse your animations
 - Optional auto-pause while a game of your choice is running, so the game can control the LEDs
 - Remembers your settings and recordings
+- Music mode: LEDs react to whatever your PC is playing (Spotify, YouTube, etc.) as a volume meter (green > yellow > red), bass/mid/treble, or a 5-band spectrum
 
 # Download
 
