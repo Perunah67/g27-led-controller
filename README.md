@@ -29,7 +29,7 @@ Install Python 3.12 (newer versions may not have a prebuilt hidapi yet)
 # Build the exe yourself
 
 - py -3.12 -m pip install pyinstaller
-- py -3.12 -m PyInstaller --onefile --windowed --name G27-LED-Controller g27_leds_10.py
+- py -3.12 -m PyInstaller --onefile --windowed --collect-all soundcard --name G27-LED-Controller g27_leds_10.py
 
 # How to use
 
